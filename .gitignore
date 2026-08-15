@@ -1,0 +1,49 @@
+# --- Go ---
+# Бинарные файлы сборки
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Зависимости Go (если не хочешь хранить точные версии в репозитории, но go.mod оставь!)
+go.sum
+
+# Тесты
+*.test
+*.out
+
+# --- Node.js / React ---
+# Папка зависимостей (вот из-за неё у тебя были все эти предупреждения!)
+node_modules/
+
+# Файлы сборки фронтенда (если делаешь npm run build)
+build/
+dist/
+
+# Lock-файлы (выбирай один, если используешь только npm или только yarn)
+# Если используешь npm — раскомментируй package-lock.json, если yarn — yarn.lock
+# package-lock.json
+# yarn.lock
+
+# --- IDE и система ---
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains (IntelliJ, WebStorm, GoLand)
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Логи и временные файлы
+logs/
+*.log
+tmp/
+temp/
